@@ -1,5 +1,5 @@
 //=============================================================================
-// rpg_objects.js v1.6.1
+// rpg_objects.js v1.6.2
 //=============================================================================
 
 //-----------------------------------------------------------------------------
@@ -3671,6 +3671,9 @@ Game_Actor.prototype.discardEquip = function(item) {
 };
 
 Game_Actor.prototype.releaseUnequippableItems = function(forcing) {
+    // if($gameSwitches.value(X)){
+    //     forcing = false
+    // }
     for (;;) {
         var slots = this.equipSlots();
         var equips = this.equips();
